@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+
+/* Variáveis de cor e estilo */
+:root {
+    --tom-laranja: #FF862A;
+    --fundo-contraste: #000000;
+    --texto-contraste: #ffffff;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Botão de acessibilidade */
+#acesso-btn {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 999;
+}
+
+/* Painel de acessibilidade */
+.painel-acesso {
+    position: fixed;
+    top: 60px;
+    left: 10px;
+    background: #f4f4f4;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0px 0px 5px rgba(0,0,0,0.3);
+}
+
+.painel-acesso ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.painel-acesso li {
+    margin-bottom: 5px;
+}
+
+/* Cabeçalho */
+.cabecalho-principal {
+    background-color: var(--tom-laranja);
+    color: white;
+}
+
+/* Imagens responsivas */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Alto contraste */
+.alto-contraste {
+    background-color: var(--fundo-contraste) !important;
+    color: var(--texto-contraste) !important;
+}
